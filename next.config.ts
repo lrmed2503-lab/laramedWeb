@@ -27,6 +27,14 @@ const nextConfig: NextConfig = {
       { source: "/contactos", destination: "/#contacto", permanent: true },
       { source: "/noticias", destination: "/", permanent: true },
       { source: "/admin/:path*", destination: "/", permanent: false },
+      // Dirección anterior con la marca mal escrita (corregida en el ERP, 2026-12-12).
+      {
+        source:
+          "/productos/espirometro-portatil-datospir-neo-siblemed-datospir-neo",
+        destination:
+          "/productos/espirometro-portatil-datospir-neo-sibelmed-datospir-neo",
+        permanent: true,
+      },
     ];
   },
   async headers() {
